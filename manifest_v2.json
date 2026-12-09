@@ -52,6 +52,10 @@
       "en": {
         "name": "EVA UNIT-01",
         "description": "EVA UNIT-01 — Unit-01, purple and green colors\nUnit-01's purple and green colors; the sync-ratio cell is actually battery, with heart rate and steps along for the ride. Free to take.\nCurrently supports Xiaomi Smart Band 10 / 11\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "EVA UNIT-01",
+        "description": "EVA UNIT-01 — 初号機、紫と緑の配色\n初号機の紫と緑の配色です。シンクロ率の欄は実はバッテリー残量で、心拍数と歩数も表示します。ご自由にどうぞ。\n現在、Xiaomi Smart Band 10 / 11に対応しています。\n動きや常時表示(AOD)、使い方は小紅書（RedNote）@叫我Brin就好 をご覧ください。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
